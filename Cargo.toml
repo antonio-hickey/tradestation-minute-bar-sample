@@ -1,0 +1,14 @@
+[package]
+name = "minute-bars-example"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["clock"] }
+log = "0.4"
+dotenvy = "0.15.7"
+env_logger = "0.10"
+reqwest = { version = "0.11", features = ["json", "rustls-tls"] }
+tokio = { version = "1", features = ["full"] }
+tradestation = "0.0.8"
